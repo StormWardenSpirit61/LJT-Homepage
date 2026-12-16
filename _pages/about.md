@@ -52,7 +52,7 @@ Publications
 
 ### 2025
 
-1. **[SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond](https://github.com/Vicent0205)** (2025, arXiv). **First author.**<br>
+1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025, arXiv). **First author.** (Has a GitHub code repository.)<br>
    Authors: Junteng Liu, Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
 2. **On the Perception Bottleneck of VLMs for Chart Understanding** (2025, arXiv). **First author.** (GitHub code repository: Vision4Chart)<br>
    Authors: Junteng Liu, Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
